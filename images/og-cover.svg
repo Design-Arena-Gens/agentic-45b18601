@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5fbf8" />
+      <stop offset="100%" stop-color="#dcebe2" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c7a5b" />
+      <stop offset="100%" stop-color="#26513a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <g transform="translate(140 110)">
+    <text x="0" y="0" font-family="Inter, sans-serif" font-size="24" fill="#2f5f44" letter-spacing="8">
+      PROGRAMME DETOX 21 JOURS
+    </text>
+    <text x="0" y="96" font-family="Playfair Display, serif" font-size="82" fill="#102a19">
+      Liver Cleanse &amp; Detox
+    </text>
+    <text x="0" y="168" font-family="Inter, sans-serif" font-size="28" fill="#3c7a5b">
+      Libérez votre foie, retrouvez votre vitalité.
+    </text>
+    <text x="0" y="224" font-family="Inter, sans-serif" font-size="20" fill="#4f6f5d">
+      Chardon-marie, pissenlit, curcuma et nutriments essentiels pour éliminer les toxines.
+    </text>
+  </g>
+  <g transform="translate(780 140)">
+    <rect x="0" y="0" width="200" height="360" rx="42" fill="#f9faf8" stroke="#d5e7dc" stroke-width="6" />
+    <rect x="36" y="-30" width="128" height="60" rx="24" fill="#d5e7dc" />
+    <rect x="28" y="132" width="144" height="140" rx="28" fill="url(#accent)" />
+    <text x="100" y="210" text-anchor="middle" font-family="Playfair Display, serif" font-size="36" fill="#fff">
+      Liver
+    </text>
+    <text x="100" y="248" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" letter-spacing="4" fill="#e0f2e8">
+      CLEANSE
+    </text>
+    <text x="100" y="276" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#f6fbf8">
+      DETOX PROGRAMME
+    </text>
+  </g>
+</svg>
